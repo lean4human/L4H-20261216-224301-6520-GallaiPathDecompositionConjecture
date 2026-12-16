@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224301-6520-GallaiPathDecompositionConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4f44707c1ddababb469d444a9ae231c89c1e7b31d4b254cf2f159a55578b9680",
+      "source": {
+        "revision": "0196c630a1e4a11e03e00576b1a0ef67ec11f273",
+        "path": "README.md",
+        "sha256": "71b14e09526a94da49880c656dcfd58b725d6182de7ce17e695d1104ffa6b10e",
+        "authors": [
+          "Paul Erdős",
+          "Tibor Gallai"
+        ],
+        "locator": "Problem 11, printed p. 101 (PDF p. 5), paragraph beginning “Gallai and I considered the following further problems.”",
+        "prior_credit": "Paul Erdős credits the conjecture to Tibor Gallai and himself in Problem 11. In the same paragraph he credits László Lovász with the case in which every vertex has odd degree. The Formal Conjectures Authors formalized the general statement as Erdos583.erdos_583.\n\n埃尔德什在第 11 题将猜想归于盖莱和他本人，并在同一段中将所有顶点度数均为奇数的情形归功于拉斯洛·洛瓦兹。Formal Conjectures 作者将一般命题形式化为 Erdos583.erdos_583。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Can every finite connected simple graph $G$ on $n$ vertices be decomposed into at most $\\lceil n/2\\rceil$ simple paths? The conjecture asks for paths $P_1,\\ldots,P_k$ in $G$ with $k\\leq \\lceil n/2\\rceil$ and the following edge partition.\n\n$$E(G)=\\bigsqcup_{i=1}^{k} E(P_i)$$\n\nEach path has no repeated vertices. Distinct paths may share vertices, and every edge of the graph must occur in exactly one path. An edge cover by paths can use an edge more than once. A vertex cover by paths only requires the vertices to be covered. A decomposition into paths and cycles also permits cycles as pieces.",
+          "title": "Gallai’s Path Decomposition Conjecture",
+          "value": "A proof would establish a uniform bound on how many simple paths are needed to partition the edges of a connected graph. A finite counterexample would identify a graph whose every simple-path edge partition exceeds the bound."
+        },
+        "zh": {
+          "statement": "任意具有 $n$ 个顶点的有限连通简单图 $G$，其边能否划分成至多 $\\lceil n/2\\rceil$ 条简单路径？猜想要求在 $G$ 中找到 $k$ 条路径 $P_1,\\ldots,P_k$，满足 $k\\leq \\lceil n/2\\rceil$，使边集满足下式。\n\n$$E(G)=\\bigsqcup_{i=1}^{k} E(P_i)$$\n\n每条路径内的顶点互不重复，不同路径可以共享顶点，原图的每条边必须恰好出现在一条路径中。用路径覆盖边时，可以重复使用同一条边。用路径覆盖顶点时，只要求覆盖所有顶点。路径与圈的分解还允许以圈作为分解部分。",
+          "title": "盖莱（Gallai）路径分解猜想",
+          "value": "证明将给出连通图用简单路径划分边集时所需路径数的统一上界。一个有限反例就能指出哪张图的所有简单路径边划分都超过该上界。"
+        }
+      }
+    }
+  }
 }
